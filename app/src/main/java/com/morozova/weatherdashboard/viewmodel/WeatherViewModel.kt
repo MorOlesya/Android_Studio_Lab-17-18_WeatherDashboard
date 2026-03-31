@@ -17,8 +17,7 @@ class WeatherViewModel : ViewModel() {
     init {
         loadWeatherData()
     }
-
-    private fun loadWeatherData() {
+    fun loadWeatherData() {
         viewModelScope.launch {
             _weatherState.value = _weatherState.value.copy(
                 isLoading = true,
